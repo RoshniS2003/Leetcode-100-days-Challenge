@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0912-sort-an-array](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0912-sort-an-array) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2073-time-needed-to-buy-tickets](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/2073-time-needed-to-buy-tickets) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0242-valid-anagram) |
+| [0912-sort-an-array](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0912-sort-an-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0240-search-a-2d-matrix-ii) |
+| [0912-sort-an-array](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0912-sort-an-array) |
 ## String
 |  |
 | ------- |
@@ -352,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0912-sort-an-array](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0912-sort-an-array) |
 ## Data Stream
 |  |
 | ------- |
@@ -421,4 +425,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0374-guess-number-higher-or-lower) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
