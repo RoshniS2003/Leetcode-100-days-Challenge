@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0287-find-the-duplicate-number) |
 ## Dynamic Programming
@@ -315,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0040-combination-sum-ii) |
 | [0079-word-search](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0079-word-search) |
+| [0090-subsets-ii](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/RoshniS2003/Leetcode-100-days-Challenge/tree/master/0131-palindrome-partitioning) |
 ## Ternary Search
 |  |
